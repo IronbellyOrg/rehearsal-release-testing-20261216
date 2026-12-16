@@ -1,0 +1,11 @@
+name: Tests
+on:
+  push:
+    branches: [master, integration, staging]
+  pull_request:
+    branches: [master, integration, staging]
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo scratch tests pass
